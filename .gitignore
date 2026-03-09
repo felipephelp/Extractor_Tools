@@ -1,0 +1,16 @@
+# Python cache / virtual env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Local outputs
+output/
+output_smoke/
+samples/input_pdf/
+
+# Internal planning files not versioned
+ACTION_PLAN.md

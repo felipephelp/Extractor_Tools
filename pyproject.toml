@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extractor-tools"
+version = "0.1.0"
+description = "Generic document extraction pipeline with local parsers and Groq VLM OCR."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=2.16.0",
+  "python-dotenv>=1.0.0",
+  "PyMuPDF>=1.26.0",
+  "pymupdf4llm>=0.2.0",
+  "pypdf>=6.0.0",
+  "pdfminer.six>=2024.0.0",
+  "pdfplumber>=0.11.0",
+  "pytesseract>=0.3.10",
+  "easyocr>=1.7.0",
+  "opencv-python>=4.9.0",
+  "numpy>=1.26.0",
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+extractor-tools = "extractor_tools.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

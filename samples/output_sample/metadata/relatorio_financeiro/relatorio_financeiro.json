@@ -1,0 +1,19 @@
+{
+  "source_file": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\input_pdf\\relatorio_financeiro.pdf",
+  "source_name": "relatorio_financeiro.pdf",
+  "tools_run": [
+    "pdfplumber",
+    "pypdf",
+    "pdfminer",
+    "pymupdf",
+    "pymupdf4llm"
+  ],
+  "errors": [],
+  "saved_files": [
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pdfplumber\\relatorio_financeiro\\relatorio_financeiro.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pypdf\\relatorio_financeiro\\relatorio_financeiro.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pdfminer\\relatorio_financeiro\\relatorio_financeiro.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf\\relatorio_financeiro\\relatorio_financeiro.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf4llm\\relatorio_financeiro\\relatorio_financeiro.md"
+  ]
+}
