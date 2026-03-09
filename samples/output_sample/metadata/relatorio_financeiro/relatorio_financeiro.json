@@ -6,7 +6,8 @@
     "pypdf",
     "pdfminer",
     "pymupdf",
-    "pymupdf4llm"
+    "pymupdf4llm",
+    "groq_vlm_ocr"
   ],
   "errors": [],
   "saved_files": [
@@ -14,6 +15,7 @@
     "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pypdf\\relatorio_financeiro\\relatorio_financeiro.txt",
     "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pdfminer\\relatorio_financeiro\\relatorio_financeiro.txt",
     "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf\\relatorio_financeiro\\relatorio_financeiro.txt",
-    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf4llm\\relatorio_financeiro\\relatorio_financeiro.md"
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf4llm\\relatorio_financeiro\\relatorio_financeiro.md",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\groq_vlm_ocr\\relatorio_financeiro\\relatorio_financeiro.txt"
   ]
 }

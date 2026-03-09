@@ -14,11 +14,13 @@ It was refactored from `Extractor.ipynb`, keeping only the extraction pipeline a
 
 ```text
 Extractor_Tools/
-  ACTION_PLAN.md
+  .gitignore
   README.md
   .env.example
   pyproject.toml
   requirements.txt
+  samples/
+    output_sample/
   src/
     extractor_tools/
       __init__.py
@@ -67,17 +69,25 @@ The VLM module accepts images directly and also renders PDF pages to PNG before 
 
 ## Installation
 
-From repo root:
+From `Extractor_Tools` repo root:
 
 ```bash
-pip install -r Extractor_Tools/requirements.txt
-pip install -e Extractor_Tools
+python -m venv .venv
+.\.venv\Scripts\python -m pip install --upgrade pip setuptools wheel
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python -m pip install -e .
 ```
 
 Optional env file:
 
 ```bash
-cp Extractor_Tools/.env.example .env
+copy .env.example .env
+```
+
+Dependency validation:
+
+```bash
+.\.venv\Scripts\python -c "import importlib; [importlib.import_module(m) for m in ['pdfminer','pdfplumber','pytesseract','easyocr','cv2','openai']]; print('ALL_IMPORTS_OK')"
 ```
 
 ## Usage
@@ -85,13 +95,13 @@ cp Extractor_Tools/.env.example .env
 Run with module entrypoint:
 
 ```bash
-python -m extractor_tools --input-dir dados --output-dir Extractor_Tools/output --mode hybrid
+.\.venv\Scripts\python -m extractor_tools --input-dir dados --output-dir output --mode hybrid
 ```
 
-Or with script entrypoint (after `pip install -e`):
+Example with explicit OCR paths on Windows:
 
 ```bash
-extractor-tools --input-dir dados --output-dir Extractor_Tools/output --mode hybrid
+.\.venv\Scripts\python -m extractor_tools --input-dir dados --output-dir output --mode hybrid --tesseract-cmd "C:\Program Files\Tesseract-OCR\tesseract.exe" --tessdata-prefix "C:\Program Files\Tesseract-OCR\tessdata"
 ```
 
 Useful flags:
@@ -120,6 +130,23 @@ Useful flags:
 ```
 
 `run_summary.json` contains global execution counters and per-file status.
+
+## Included sample outputs
+
+Versioned sample outputs are in `samples/output_sample` and include:
+
+- PDF text extraction:
+  - `pdfplumber`
+  - `pypdf`
+  - `pdfminer`
+  - `pymupdf`
+  - `pymupdf4llm`
+- OCR on `nota2.png`:
+  - `tesseract`
+  - `easyocr`
+  - `groq_vlm_ocr`
+- VLM extraction on PDF pages:
+  - `groq_vlm_ocr/relatorio_financeiro`
 
 ## Notes for GitHub publish
 

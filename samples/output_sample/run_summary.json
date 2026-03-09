@@ -1,12 +1,23 @@
 {
-  "mode": "local",
+  "mode": "hybrid",
   "input_dir": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\input_pdf",
   "output_dir": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample",
-  "total_files": 1,
-  "processed": 1,
+  "total_files": 2,
+  "processed": 2,
   "skipped": 0,
   "failed": 0,
   "results": [
+    {
+      "file": "nota2.png",
+      "status": "processed",
+      "errors": [],
+      "saved_files": [
+        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\tesseract\\nota2\\nota2.txt",
+        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\easyocr\\nota2\\nota2.txt",
+        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\groq_vlm_ocr\\nota2\\nota2.txt"
+      ],
+      "metadata_file": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\metadata\\nota2\\nota2.json"
+    },
     {
       "file": "relatorio_financeiro.pdf",
       "status": "processed",
@@ -16,7 +27,8 @@
         "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pypdf\\relatorio_financeiro\\relatorio_financeiro.txt",
         "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pdfminer\\relatorio_financeiro\\relatorio_financeiro.txt",
         "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf\\relatorio_financeiro\\relatorio_financeiro.txt",
-        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf4llm\\relatorio_financeiro\\relatorio_financeiro.md"
+        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\pymupdf4llm\\relatorio_financeiro\\relatorio_financeiro.md",
+        "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\groq_vlm_ocr\\relatorio_financeiro\\relatorio_financeiro.txt"
       ],
       "metadata_file": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\metadata\\relatorio_financeiro\\relatorio_financeiro.json"
     }

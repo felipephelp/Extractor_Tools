@@ -1,0 +1,15 @@
+{
+  "source_file": "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\input_pdf\\nota2.png",
+  "source_name": "nota2.png",
+  "tools_run": [
+    "tesseract",
+    "easyocr",
+    "groq_vlm_ocr"
+  ],
+  "errors": [],
+  "saved_files": [
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\tesseract\\nota2\\nota2.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\easyocr\\nota2\\nota2.txt",
+    "C:\\Users\\fepac\\Unicamp_Project\\Extractor_Tools\\samples\\output_sample\\Ferramenta_de_Extracao\\groq_vlm_ocr\\nota2\\nota2.txt"
+  ]
+}
