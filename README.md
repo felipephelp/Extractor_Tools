@@ -31,6 +31,45 @@ Extractor_Tools/
       pipeline.py
 ```
 
+## Visual flowchart (GitHub)
+
+GitHub renders Mermaid natively, so the pipeline can be viewed visually in the repository page.
+For the full version with legend and detailed branches, see:
+`docs/EXTRACTION_CALL_FLOW.md`
+
+```mermaid
+flowchart TD
+    A["Input: python -m extractor_tools / extractor-tools"]:::entry
+    B["__main__.py -> cli.main()"]:::module
+    C["Parse args + build PipelineConfig"]:::process
+    D["ExtractionPipeline.run()"]:::process
+    E{"File type?"}:::decision
+    F["Text (.txt/.md): read raw text"]:::process
+    G["PDF: local extractors"]:::module
+    H["Image: tesseract + easyocr"]:::module
+    I{"VLM enabled?"}:::decision
+    J["Groq VLM OCR (Maverick/fallback)"]:::module
+    K["Save extraction outputs"]:::output
+    L["Save metadata + run_summary.json"]:::output
+    M["Skip unsupported extension"]:::error
+
+    A --> B --> C --> D --> E
+    E -- "text" --> F --> K
+    E -- "pdf" --> G --> I
+    E -- "image" --> H --> I
+    E -- "other" --> M --> D
+    I -- "yes" --> J --> K
+    I -- "no" --> K
+    K --> L
+
+    classDef entry fill:#E3F2FD,stroke:#1E88E5,color:#0D47A1,stroke-width:2px;
+    classDef process fill:#E8F5E9,stroke:#43A047,color:#1B5E20,stroke-width:2px;
+    classDef decision fill:#FFF8E1,stroke:#F9A825,color:#E65100,stroke-width:2px;
+    classDef module fill:#E0F7FA,stroke:#00838F,color:#004D40,stroke-width:2px;
+    classDef output fill:#EDE7F6,stroke:#5E35B1,color:#311B92,stroke-width:2px;
+    classDef error fill:#FFEBEE,stroke:#E53935,color:#B71C1C,stroke-width:2px;
+```
+
 ## Supported document types
 
 - PDF: `.pdf`
